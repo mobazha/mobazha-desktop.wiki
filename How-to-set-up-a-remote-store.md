@@ -1,3 +1,5 @@
+Steps
+=============================================
 1. Download the Mobazha node binary to your remote machine and make it executable.
 
 ```
@@ -68,3 +70,8 @@ telnet xx.xx.xx.xx 5102
 <img width="1119" alt="image" src="https://github.com/mobazha/mobazha/assets/34826428/73061b7e-e8bb-4f51-b20a-5af679398d60">
 
 <img width="1036" alt="image" src="https://github.com/mobazha/mobazha/assets/34826428/5d982414-9d8b-4294-b249-8359c68cf501">
+
+Video
+=============================================
+Show about how to setup a remote store.
+https://youtu.be/i84R35SCkUA
